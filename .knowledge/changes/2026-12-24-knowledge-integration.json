@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-24-knowledge-integration",
+  "date": "2026-12-24",
+  "impact": "update",
+  "summary": "Integra el contrato de mantenimiento del conocimiento y conserva los criterios locales.",
+  "documents": [
+    ".knowledge/README.md"
+  ],
+  "evidence": []
+}

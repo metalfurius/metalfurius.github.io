@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "contractVersion": 1,
+  "repository": "metalfurius/metalfurius.github.io",
+  "hub": "metalfurius/project-knowledge",
+  "role": "source",
+  "lifecycle": "maintenance",
+  "privacy": "standard",
+  "documents": [
+    "README.md",
+    ".knowledge/README.md"
+  ]
+}
