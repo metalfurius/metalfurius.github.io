@@ -9,7 +9,7 @@ permissions:
   contents: read
 jobs:
   knowledge-impact:
-    name: knowledge-impact
+    name: ${{ github.event_name == 'workflow_dispatch' && 'knowledge-validation' || 'knowledge-impact' }}
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2

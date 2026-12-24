@@ -27,6 +27,7 @@ Ejemplo neutral:
 
 Valida con Node 24: `node .knowledge/check.mjs --base <SHA-base-del-PR>`.
 Sin --base se comprueba estructura, no se afirma una entrega nueva.
+El lanzamiento manual publica knowledge-validation; solo push y PR publican knowledge-impact con base.
 
 ## Privacidad
 
